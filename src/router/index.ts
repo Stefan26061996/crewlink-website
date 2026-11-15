@@ -36,6 +36,18 @@ const routes: RouteRecordRaw[] = [
 		meta: { title: 'Datenlöschung - Crewlink' },
 	},
 	{
+		path: '/behoerden',
+		name: 'authorities',
+		component: () => import('../views/AuthoritiesView.vue'),
+		meta: { title: 'Behörden - Crewlink' },
+	},
+	{
+		path: '/behoerden/start/:token?',
+		name: 'authority-start',
+		component: () => import('../views/OpenInAppView.vue'),
+		meta: { title: 'Als Behörde anmelden', deepLink: true },
+	},
+	{
 		path: '/@:username',
 		name: 'deep-link-profile',
 		component: () => import('../views/OpenInAppView.vue'),

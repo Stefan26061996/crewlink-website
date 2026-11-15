@@ -36,6 +36,10 @@
 					<li>
 						<router-link :to="{ name: 'delete-data' }">Datenlöschung</router-link>
 					</li>
+
+					<li>
+						<router-link :to="{ name: 'authorities' }">Behörden</router-link>
+					</li>
 				</ul>
 			</nav>
 		</div>
