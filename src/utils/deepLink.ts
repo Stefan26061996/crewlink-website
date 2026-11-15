@@ -10,6 +10,14 @@ export function parseDeepLinkPath(pathname: string): ParsedDeepLink {
 	const listing = pathname.match(/^\/listings\/([^/]+)$/)
 	if (listing) return { type: 'listing', id: listing[1] }
 
+	if (pathname === '/behoerden/start') {
+		return { type: 'authorityStart', id: '' }
+	}
+	const authorityStart = pathname.match(/^\/behoerden\/start\/([^/]+)$/)
+	if (authorityStart) {
+		return { type: 'authorityStart', id: authorityStart[1] }
+	}
+
 	return { type: 'unknown', id: '' }
 }
 

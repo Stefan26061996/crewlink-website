@@ -7,7 +7,7 @@
     "details": [
       {
         "appID": "NLBVR6J4KB.com.crewlink.eventify",
-        "paths": ["/@*", "/events/*", "/listings/*"]
+        "paths": ["/@*", "/events/*", "/listings/*", "/behoerden/start", "/behoerden/start/*"]
       }
     ]
   }
