@@ -25,10 +25,6 @@
 						<AppStoreButton />
 					</li>
 				</ul>
-
-				<p class="authorities-link">
-					<router-link :to="{ name: 'authorities' }">Behörden</router-link>
-				</p>
 			</div>
 
 			<div class="hero">
@@ -327,11 +323,6 @@
 				margin-top: 24px;
 
 				transition: margin 0.2s, gap 0.2s;
-			}
-
-			.authorities-link {
-				margin-top: 16px;
-				font-size: 1rem;
 			}
 		}
 
